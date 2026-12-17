@@ -1,5 +1,4 @@
--- KS-JHNZ Mobile | Packed obfuscated loader
--- Payload dibuat berpotongan agar tidak menjadi satu baris raksasa.
+-- KS-JHNZ Mobile
 local _k=173
 local _p={
     "c1c2ceccc18de6e8f4f2eee2e3ebe4ea8d908dd6a78d8d8d8de8c3cccfc1c8c98d908dd9dfd8c881a78d8d8d8de6c8d4de8d908dd6a78d8d",
